@@ -18,4 +18,5 @@ Supported agents:
 ## Documentation
 
 - [Concept](docs/concept.md) — what this service is, what it deliberately isn't, its data models and open questions.
+- [Features](docs/features/README.md) — the concept broken down into features, and what each one delivers.
 - [Creating a Delegate](docs/create-dlg.md)
