@@ -1,7 +1,7 @@
 {
   "name": "gale-ms-dispatcher",
-  "version": "1.0.0",
-  "description": "Dispatches tasks to agents in the Gale ecosystem",
+  "version": "1.0.1",
+  "description": "DEPRECATED: no longer maintained, use nicolasances/ape-tasks instead. Dispatches tasks to agents in the Gale ecosystem",
   "main": "index.js",
   "scripts": {
     "dev": "npx nodemon",
