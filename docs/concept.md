@@ -1,3 +1,5 @@
+> **DEPRECATED.** This service is no longer maintained. Use [nicolasances/ape-tasks](https://github.com/nicolasances/ape-tasks) to manage agent tasks. This document is kept for historical reference only.
+
 # Gale Dispatcher — Concept
 
 > Status: concept / decision document. **Nothing in it is implemented yet** — this repo is

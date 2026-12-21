@@ -1,5 +1,7 @@
 # Gale Dispatcher Service
 
+> **⚠️ DEPRECATED.** This repository is no longer maintained. Use [nicolasances/ape-tasks](https://github.com/nicolasances/ape-tasks) to manage agent tasks instead.
+
 This service is taking care of dispatching tasks to agents in my Gale ecosystem.
 
 Gale was a first attempt to build an agent orchestrator, and I am now moving towards a different setup. So the Github Gale project is NOT up-to-date with this service here. 
